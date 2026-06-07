@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Belajar HTML</title>
+    <link rel="stylesheet" href="./1-dasar-css.css" />
+  </head>
+  <body>
+    <h1>Belajar HTML</h1>
+
+    <!-- Materi 1 - Tag Semantik -->
+    <!-- 
+        Note : Tag semantik artinya bahwa sebuah tag sekarang memiliki makna dan tujuan
+    -->
+    <!-- Contoh Tag Semantik : -->
+    <header></header>
+    <nav></nav>
+    <main></main>
+    <section></section>
+    <article></article>
+    <footer></footer>
+
+    <!-- Materi 2 : Tag Penting HTML -->
+    <!-- 1. Heading (h1 - h6) -->
+    <h1>Hello world (Ukuran terbesar)</h1>
+    <h2 class="judul">Hello world</h2>
+    <h3>Hello world</h3>
+    <h4>Hello world</h4>
+    <h5>Hello world</h5>
+    <h6>Hello world (Ukuran terkecil)</h6>
+
+    <!-- 2. p (paragraf) -->
+    <p>saya adalah seorang frontend developer</p>
+
+    <!-- 3. a (anchor / link / hyperlink) -->
+    <a href="https://www.youtube.com/">Buka Youtube</a>
+    <a href="https://www.youtube.com/" target="_blank">Buka Youtube</a>
+
+    <!-- 4. img (image) -->
+    <img
+      src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS563EcZEt1TjsYhz3zoWRp53vUd12F9dSxiw&s"
+      alt="Ini adalah gambar albert einstein"
+    />
+    <img src="./assets/gambar1.jpg" alt="Ini adalah gambar albert einstein" />
+
+    <!-- 5. button -->
+    <button id="tombol">Simpan</button>
+
+    <!-- 6. list : ordered-list dan unordered-list -->
+    <!-- -. Ordered List : List yang berurutan -->
+    <ol class="list" id="list">
+      <li>Nasi Goreng</li>
+      <li>Ayam Goreng</li>
+      <li>Kebab</li>
+    </ol>
+
+    <!-- -. Unordered List : List yang tidak berurutan -->
+    <ul>
+      <li>Nasi Goreng</li>
+      <li>Ayam Goreng</li>
+      <li>Kebab</li>
+    </ul>
+
+    <!-- 7. form -->
+    <form></form>
+
+    <!-- 8. input -->
+    <form>
+      <input type="text" placeholder="Masukkan nama..." />
+      <input type="number" placeholder="Masukkan umur..." />
+      <input type="email" placeholder="Masukkan email..." />
+      <input type="password" placeholder="Masukkan password" />
+      <input type="date" />
+
+      <br />
+      <input type="radio" name="gender" /> Laki-laki
+      <input type="radio" name="gender" /> Perempuan
+
+      <br />
+      <input type="checkbox" name="hobby" />coding
+      <input type="checkbox" name="hobby" />basket
+      <input type="checkbox" name="hobby" />motoran
+    </form>
+
+    <!-- 9. textarea -->
+    <form>
+      <textarea name="alamat" id="alamat"></textarea>
+    </form>
+
+    <br />
+
+    <!-- 10. label -->
+    <form>
+      <label for="nama">Nama : </label>
+      <input type="text" placeholder="Masukkan nama..." name="nama" />
+      <br />
+      <label for="umur">Umur : </label>
+      <input type="number" placeholder="Masukkan umur..." name="umur" />
+      <br />
+      <label for="email">Email : </label>
+      <input type="email" placeholder="Masukkan email..." name="email" />
+      <br />
+      <label for="password">Password : </label>
+      <input type="password" placeholder="Masukkan password" name="password" />
+      <br />
+      <label for="tanggal-lahir">Tanggal Lahir</label>
+      <input type="date" name="tanggal-lahir" />
+
+      <br />
+      <input type="radio" name="gender" /> Laki-laki
+      <input type="radio" name="gender" /> Perempuan
+
+      <br />
+      <input type="checkbox" name="hobby" />coding
+      <input type="checkbox" name="hobby" />basket
+      <input type="checkbox" name="hobby" />motoran
+    </form>
+  </body>
+</html>

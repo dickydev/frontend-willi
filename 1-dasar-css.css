@@ -1,0 +1,39 @@
+/* Materi 1 : CSS Selector -> cara memilih Tag HTML di CSS */
+/* Macam-macam selector :
+    1. tag html 
+    2. class
+    3. id
+    4. kombinasi
+*/
+/* 1. tag html */
+h1 {
+  color: red;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+p {
+  color: red;
+}
+
+/* 2. class (.) */
+.judul {
+  color: blue;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 40px;
+}
+
+/* 3. id (#) */
+#tombol {
+  background-color: red;
+  color: white;
+  width: 100px;
+  height: 40px;
+  border: 1px solid black;
+  border-radius: 360px;
+}
+
+/* 4. kombinasi */
+ol.list#list {
+  background-color: yellow;
+  border: 1px solid black;
+}
