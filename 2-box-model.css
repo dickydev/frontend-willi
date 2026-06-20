@@ -1,0 +1,30 @@
+.kotak {
+  background-color: red;
+
+  /* Property width : lebar elemen */
+  width: 200px;
+  /* Property height : tinggi elemen */
+  height: 200px;
+  color: white;
+  text-align: center;
+  line-height: 200px;
+
+  /* BOX MODEL */
+  /* 1. Padding : Ruang dalam konten */
+  /* padding: 50px; */
+  padding-top: 20px;
+  padding-right: 100px;
+  padding-bottom: 30px;
+  padding-left: 150px;
+
+  /* 2. Border : Garis tepi */
+  /* Struktur border : tebal tipe warna; */
+  border: 10px solid black;
+
+  /* 3. Margin : Ruang diluar elemen */
+  /* margin: 100px; */
+  margin-top: 50px;
+  margin-right: 100px;
+  margin-bottom: 200px;
+  margin-left: 50px;
+}

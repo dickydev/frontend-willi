@@ -37,3 +37,17 @@ ol.list#list {
   background-color: yellow;
   border: 1px solid black;
 }
+
+/* Materi 2 : Specificity */
+/* Browser memilih selector yang paling spesifik. */
+/* 
+  Prioritar Specificity : 
+  1. ID (#)
+  2. Class (.)
+  3. Tag HTML atau Elemen
+*/
+
+/* Contoh */
+#hero{} /* Paling spesifik */
+.navbar{} 
+p{} /* Paling tidak spesifik */

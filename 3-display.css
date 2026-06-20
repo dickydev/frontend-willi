@@ -1,0 +1,25 @@
+/* DISPLAY */
+/* 1. INLINE */
+/* p {
+  display: inline;
+} */
+span {
+  background-color: blue;
+  height: 200px;
+}
+
+/* 2. BLOCK */
+/* span {
+  display: block;
+} */
+p {
+  background-color: red;
+  height: 100px;
+}
+
+/* 3. INLINE-BLOCK */
+a {
+  display: inline-block;
+  background-color: green;
+  height: 100px;
+}
