@@ -1,0 +1,42 @@
+/* Styling Dasar CSS */
+
+/* 1. Color */
+p {
+  color: red;
+  /* color: #ff0000; */
+  /* color: rgb(255, 0, 0); */
+}
+
+/* 2. background */
+.kotak {
+  width: 100%;
+  height: 200px;
+
+  background-color: green;
+  background-image: url('./assets/gambar1.jpg');
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+}
+
+/* 3. font */
+p {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 40px;
+  font-weight: 900;
+  font-style: italic;
+  font-variant: small-caps;
+}
+
+/* 4. text */
+p {
+  text-align: center;
+  text-decoration: line-through;
+  text-transform: uppercase;
+  text-shadow: 2px 2px 2px #000000;
+}
+
+/* 5. border radius */
+.kotak {
+  border-radius: 360px 0px 360px 0px;
+}
